@@ -1,0 +1,215 @@
+{
+ "main|one_value": {
+  "untreated": {
+   "inc_lo": 23.254978503326114,
+   "inc_hi": 84.50980833967938,
+   "solved": false,
+   "reason": "target below the increment at the lower bound",
+   "extended": {
+    "inc_lo": 1.449578112117623,
+    "inc_hi": 84.50980833967938,
+    "solved": true,
+    "C_from_lower": 8.752489078231429,
+    "C_from_upper": 8.752489078231429,
+    "C": 8.752489078231429,
+    "inc_at_C": 13.412729024476564,
+    "iterations_lo": 4,
+    "iterations_hi": 4,
+    "unique": true
+   }
+  },
+  "high": {
+   "inc_lo": 71.15973505038343,
+   "inc_hi": 189.97729357182033,
+   "solved": false,
+   "reason": "target below the increment at the lower bound",
+   "note": "lower bound = C-HCl of the untreated level (untreated not solved)",
+   "extended": {
+    "inc_lo": 13.078907994101716,
+    "inc_hi": 189.97729357182033,
+    "solved": true,
+    "C_from_lower": 21.62009615663905,
+    "C_from_upper": 21.62009615663905,
+    "C": 21.62009615663905,
+    "inc_at_C": 65.26295110201184,
+    "iterations_lo": 4,
+    "iterations_hi": 4,
+    "unique": true
+   }
+  }
+ },
+ "main|measured_points": {
+  "untreated": {
+   "inc_lo": 62.46196238609007,
+   "inc_hi": 84.8028531924227,
+   "solved": false,
+   "reason": "target below the increment at the lower bound"
+  },
+  "high": {
+   "inc_lo": 191.3710031926099,
+   "inc_hi": 189.9130292034433,
+   "solved": false,
+   "reason": "target below the increment at the lower bound",
+   "note": "untreated not solved: untreated pair fixed at C-HCl (25.11), lower bound of high = 25.11"
+  }
+ },
+ "main|freundlich": {
+  "untreated": {
+   "inc_lo": 14.917896001247707,
+   "inc_hi": 20.335539199109938,
+   "solved": false,
+   "reason": "target below the increment at the lower bound"
+  },
+  "high": {
+   "inc_lo": 20.806116905944087,
+   "inc_hi": 180.21291546632108,
+   "solved": true,
+   "C_from_lower": 49.326832548857595,
+   "C_from_upper": 49.326832548857595,
+   "C": 49.326832548857595,
+   "inc_at_C": 65.24631125464988,
+   "iterations_lo": 4,
+   "iterations_hi": 4,
+   "unique": true,
+   "note": "untreated not solved: untreated pair fixed at C-HCl (25.11), lower bound of high = 25.11"
+  }
+ },
+ "a1.6|one_value": {
+  "untreated": {
+   "inc_lo": 24.06384812794902,
+   "inc_hi": 75.69714845264815,
+   "solved": false,
+   "reason": "target below the increment at the lower bound",
+   "extended": {
+    "inc_lo": 1.4602607103668224,
+    "inc_hi": 75.69714845264815,
+    "solved": true,
+    "C_from_lower": 8.376997650544771,
+    "C_from_upper": 8.376997650544771,
+    "C": 8.376997650544771,
+    "inc_at_C": 13.418211932484473,
+    "iterations_lo": 4,
+    "iterations_hi": 4,
+    "unique": true
+   }
+  },
+  "high": {
+   "inc_lo": 81.23167853944072,
+   "inc_hi": 98.69210963377108,
+   "solved": false,
+   "reason": "target below the increment at the lower bound",
+   "note": "lower bound = C-HCl of the untreated level (untreated not solved)",
+   "extended": {
+    "inc_lo": 13.3420583411384,
+    "inc_hi": 98.69210963377108,
+    "solved": true,
+    "C_from_lower": 16.985801544533647,
+    "C_from_upper": 16.985801544533647,
+    "C": 16.985801544533647,
+    "inc_at_C": 65.75400543309351,
+    "iterations_lo": 6,
+    "iterations_hi": 6,
+    "unique": true
+   }
+  }
+ },
+ "a1|one_value": {
+  "untreated": {
+   "inc_lo": 24.882824357933334,
+   "inc_hi": 56.63460019956487,
+   "solved": false,
+   "reason": "target below the increment at the lower bound",
+   "extended": {
+    "inc_lo": 1.469154878782943,
+    "inc_hi": 56.63460019956487,
+    "solved": true,
+    "C_from_lower": 8.107998042349708,
+    "C_from_upper": 8.107998042349708,
+    "C": 8.107998042349708,
+    "inc_at_C": 13.4286231074861,
+    "iterations_lo": 4,
+    "iterations_hi": 4,
+    "unique": true
+   }
+  },
+  "high": {
+   "inc_lo": 61.354695483091014,
+   "inc_hi": 61.74395561450895,
+   "solved": false,
+   "reason": "target above the increment at the upper bound",
+   "note": "lower bound = C-HCl of the untreated level (untreated not solved)",
+   "extended": {
+    "inc_lo": 13.74540406572657,
+    "inc_hi": 61.74395561450895,
+    "solved": false,
+    "reason": "target above the increment at the upper bound"
+   }
+  }
+ },
+ "nohairs|one_value": {
+  "untreated": {
+   "inc_lo": 18.083343840534933,
+   "inc_hi": 44.65119904422491,
+   "solved": false,
+   "reason": "target below the increment at the lower bound",
+   "extended": {
+    "inc_lo": 1.5048215169219838,
+    "inc_hi": 44.65119904422491,
+    "solved": true,
+    "C_from_lower": 11.393683949256765,
+    "C_from_upper": 11.393683949256765,
+    "C": 11.393683949256765,
+    "inc_at_C": 13.401064249917873,
+    "iterations_lo": 5,
+    "iterations_hi": 5,
+    "unique": true
+   }
+  },
+  "high": {
+   "inc_lo": 64.09036727420398,
+   "inc_hi": 186.37090830036584,
+   "solved": true,
+   "C_from_lower": 25.95098330636983,
+   "C_from_upper": 25.95098330636983,
+   "C": 25.95098330636983,
+   "inc_at_C": 65.20405693833305,
+   "iterations_lo": 2,
+   "iterations_hi": 2,
+   "unique": true,
+   "note": "lower bound = C-HCl of the untreated level (untreated not solved)"
+  }
+ },
+ "start2|one_value": {
+  "untreated": {
+   "inc_lo": 17.84479466753594,
+   "inc_hi": 64.34044313306372,
+   "solved": false,
+   "reason": "target below the increment at the lower bound",
+   "extended": {
+    "inc_lo": 0.9383872602603639,
+    "inc_hi": 64.34044313306372,
+    "solved": true,
+    "C_from_lower": 13.083377058543057,
+    "C_from_upper": 13.083377058543057,
+    "C": 13.083377058543057,
+    "inc_at_C": 13.409401037510841,
+    "iterations_lo": 4,
+    "iterations_hi": 4,
+    "unique": true
+   }
+  },
+  "high": {
+   "inc_lo": 56.7578101162593,
+   "inc_hi": 187.89688336280975,
+   "solved": true,
+   "C_from_lower": 32.42215858926051,
+   "C_from_upper": 32.42215858926051,
+   "C": 32.42215858926051,
+   "inc_at_C": 65.32689244997488,
+   "iterations_lo": 2,
+   "iterations_hi": 2,
+   "unique": true,
+   "note": "lower bound = C-HCl of the untreated level (untreated not solved)"
+  }
+ }
+}

@@ -1,0 +1,1 @@
+mass balance: soil loss 5.3928459, cumulative uptake 5.3928459, inflow at r1 0 (umol_per_cm2_root_surface); error -0.0000 %

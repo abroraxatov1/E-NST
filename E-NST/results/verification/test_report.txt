@@ -1,0 +1,94 @@
+FILE: src/E-NST_1.0.py
+      preset NO₃⁻ – maize – anion (b ≈ θ)                   cum_uptake=5.68046e-02
+      preset P – spinach – linear b – no root hairs         cum_uptake=4.24462e-03
+      preset P – spinach – linear b – with root hairs [old  cum_uptake=8.18137e-03
+      preset K – maize – Herrenhausen (Claassen 1976)       cum_uptake=8.19717e-07
+[PASS] all built-in presets finite and >= 0  []
+[PASS] growth type exp: L(7d)  got 1644.46 expected 1644.46
+[PASS] growth type exp_disc: L(7d)  got 1054.14 expected 1054.14
+[PASS] growth type lin: L(7d)  got 170.00 expected 170.00
+[PASS] extreme v0 (6.39e-5), legacy options: bounded by 1.5*Cli  max|Cl(r0)|=0.1315
+[PASS] extreme v0 (6.39e-5), default options: finite, bounded, converged  max Cl(r0)/Cli = 11.79 (200 nodes) / 12.57 (800 nodes)  [physical accumulation: water enters solute-free at closed r1]
+[PASS] output days land exactly + t=0 profile is undepleted  [0.0, 0.01, 0.02, 0.3]
+[PASS] static root: hair age fraction 1 before day 7, 0 after  
+[PASS] exp growth: steady hair age fraction = 1-exp(-k*7)  got 0.6501 expected 0.6501
+[PASS] r1 from root-length density  got 0.46066 expected 0.46066
+[PASS] measured buffer curve on a straight line == linear b  dev=0.0000%
+   r0 sweep (r0 x10, n_hair x10, L0 /10, r1 x sqrt10) — total umol, 100 vs 1000 nodes
+   treatment 1: r0=0.0072   noRH 100/1000 =   1831.06/  1829.13   RH 100/1000 =   2527.77/  2523.00
+   treatment 2: r0=0.072    noRH 100/1000 =    661.60/   660.11   RH 100/1000 =    969.08/   966.17
+   treatment 3: r0=0.72     noRH 100/1000 =    441.39/   440.06   RH 100/1000 =    590.21/   587.96
+   treatment 4: r0=7.2      noRH 100/1000 =    414.42/   413.01   RH 100/1000 =    541.75/   539.91
+   treatment 5: r0=72       noRH 100/1000 =    411.71/   410.21   RH 100/1000 =    537.24/   534.92
+[PASS] r0 sweep: 100-node vs 1000-node agree within 5%  worst rel diff 0.43%
+[PASS] exact Carslaw-Jaeger, r0=0.0072  solver=0.23225 exact=0.23232 ratio=0.9997
+[PASS] exact Carslaw-Jaeger, r0=0.72  solver=4.33152 exact=4.33170 ratio=1.0000
+[PASS] mass balance v0=0, r0=0.0072  dM/cu=0.9999
+[PASS] mass balance v0=0, r0=0.72  dM/cu=1.0000
+[PASS] mass balance with root hairs (v0=0)  dM/(root+hair)=0.9998  hair share=66%
+[PASS] mass balance v0>0 (supply+sealed), no hairs, r0=0.0072  dM/cu = 1.0000 / 1.0000  (v0 = 1.68e-6 / 1e-4)
+[PASS] mass balance v0>0 (supply+sealed), no hairs, r0=0.72  dM/cu = 1.0000 / 1.0000  (v0 = 1.68e-6 / 1e-4)
+[PASS] mass balance v0>0 with root hairs  dM/(root+hair) = 1.0000 / 1.0000
+[PASS] mass balance incl. inflow at r1 (supply+open): soil loss = uptake - inflow  ratio = 1.0000 / 1.0000 / 1.0000 / 1.0000   inflow/uptake = 0.03 / 0.92 / 0.12 / 0.99
+[PASS] mass balance incl. inflow at r1 (supply+const): soil loss = uptake - inflow  ratio = 1.0000 / 1.0000 / 1.0000 / 1.0000   inflow/uptake = 0.03 / 0.92 / 0.12 / 0.99
+[PASS] legacy options selectable (extra+open reproduces 0.271; const runs)  dM/cu=0.2712
+[PASS] mass balance, measured curve, Cli=0.112 (OUTSIDE range)  dM/cu=1.0000 (4001 steps) / 1.0000 (1001 steps)
+[PASS] mass balance, measured curve, Cli=5.44 (inside range)  dM/cu=1.0000 (4001 steps) / 1.0000 (1001 steps)
+[PASS] time-step independence 750 vs 6000 steps: NO₃⁻ – maize – anion (b ≈ θ)  diff=+0.00%
+[PASS] time-step independence 750 vs 6000 steps: P – spinach – linear b – no root h  diff=+0.02%
+[PASS] hair uptake grid convergence: NST3 run V3 (linear b)  100 nodes +0.07%, 400 nodes +0.01% vs 1600 nodes
+[PASS] hair uptake grid convergence: NST3 run V4 (Freundlich 0.5)  100 nodes +0.03%, 400 nodes -0.00% vs 1600 nodes
+[PASS] hair uptake grid convergence: P spinach  100 nodes +0.14%, 400 nodes -0.02% vs 1600 nodes
+[PASS] Syring-Claassen quasi-stationary routine reproduces the paper (Table 1) and curve 1  curve 1: Ca0 8.53 (paper 8.53), Jr 100.0% (paper 99.9%); curve 2: Ca0 0.024 (paper 0.024), Jr 96.0% (paper 96.0%); curve 3: Ca0 0.000928 (paper 0.000928), Jr 48.1% (paper 48.1%)
+[PASS] hair modes syring/baldwin: mass balance closes and hair uptake <= local sink  syring: balance 1.0000, hairs -26.4% vs local; baldwin: balance 1.0000, hairs -22.7% vs local
+[PASS] hair mode syring equals local sink for weak uptake  ratio 1.000000
+[PASS] hair table equals the same hairs given as one length class; A_h/A_r = n*r_h*L/r0  total 1.16198e-02 vs 1.16198e-02; ratio 0.6084 (expected 0.6084)
+[PASS] one (cl, c) pair = linear buffer b = c/cl, Cli = cl  1.807465e-01 vs 1.807465e-01
+[PASS] Freundlich fit of pairs recovers alpha, N and gives the same uptake  alpha=475.0000, N=0.30000
+[PASS] interpolation of pairs on a straight line = linear buffer  dev 2.2e-15
+[PASS] derived inputs: De = Dl*theta*f/b, f from theta when requested  De=3.1758e-08 cm2/s, b(Cli)=50.50
+[PASS] hair counts per segment = the same hairs as a table of half distances  total 4.544524e-01, A_h/A_r 1.605
+[PASS] three-step buffer through the origin: slope below the first pair = c/cl, c(0) = 0  b(0.05)=35.56, b(0.3)=5.90
+[PASS] E-NST input file: nested -> flat -> nested -> flat is lossless; r1 from root length and soil volume; f by Barraclough-Tinker  uptake 4.544463e-01
+[PASS] planar geometry: perfect-sink uptake equals the exact planar solution 2*b*Ci*sqrt(kappa*t/pi)  ratio 0.99995
+[PASS] planar mass balance with hairs: closed and sealed boundary, one pair and 3-step buffer, v0 = 2.7e-7 and 1e-4  worst deviation 0.025%
+[PASS] planar model agrees with the 73 cm cylinder stand-in (per cm2 of root surface)  cylinder/planar = 1.0018
+[PASS] E-NST input file carries the planar geometry and slab thickness (round trip)  thickness 1.8
+[PASS] hair/root surface ratio is the same in planar and cylindrical geometry (hairs per cm root / root radius)  1.6048
+[PASS] planar nonlinear (3-step) buffer: refinement; 800 nodes / 6400 steps within 0.1 %  6400 steps +0.006%, 400 steps +0.00% (vs 1600 nodes / 12800 steps)
+[PASS] hair sink: beta = q/s and the hair flux equals Eq. 13 of Syring & Claassen (2000) (200 random parameter sets)  beta dev 2.2e-16, flux dev 0.0e+00
+[PASS] Imax per root cylinder: Imax_eff = Imax/(1 + A_h/A_r) for cylinder and hairs; no-hair run keeps Imax (0.4488 umol/cm at 7 d)  Imax_eff 6.642e-06 (A_h/A_r 1.605), no hairs 0.44879, influx at t=0 6.371e-06 vs 6.371e-06
+[PASS] imax_basis = total_surface keeps Imax unchanged (for comparisons with NST 3.0 inputs)  1.730e-05
+[PASS] input file: DAP time axis (start 2, end 7 -> 5 days; outputs 4 and 7 DAP -> 2 and 5 days), ion default Dl, r1 from root length density  t_end 5, outputs 2, 5
+[PASS] guard: f below zero (theta 0.10 with Barraclough-Tinker) is refused with a clear message  ValueError
+[PASS] Imax given per cm root equals the same capacity given per cylinder surface  Imax_eff 6.642e-06
+[PASS] buffer model words: one pair -> one_value, several measured pairs -> measured_points  one_value, measured_points
+[PASS] test 1: A_r/A_p = 1 (explicit or default) gives the same planar result as without the key (reference regenerated)  total 1.972174775
+[PASS] test 2: soil not limiting (Cli = 100): uptake in 1 day approaches Imax * A_r/A_p * t for A_r/A_p = 1 and 3.1  fractions of Imax*a*t: 0.9997, 0.9997
+[PASS] A_r/A_p = 3.1: hair/root surface ratio stays 1.605 and Imax_eff stays 6.64e-6; uptake rises (soil supply still limits it)  A_h/A_r 1.6048, Imax_eff 6.642e-06, uptake 2.1410 vs 1.9722
+[PASS] result De uses the buffer power at Cli for a Freundlich buffer (not buf_b)  De 2.3114e-07, b(Cli) 4.818
+[PASS] start time with decimals: start 3 DAP -> outputs at DAP 4 and 7; start 2.5 -> 1.5 and 4.5 days after the start  1, 4 / 1.5, 4.5
+[PASS] values are saved at every output day and at the last step (last row exactly at day 7.000; profile times exactly 0, 1, 4, 7)  last t 7.000000000000, steps used 6400 (nominal 6400)
+[PASS] mass balance (soil loss against cumulative uptake): linear buffer exact (< 1e-6 %), nonlinear buffers (3-step, Freundlich) below 0.002 %; planar and cylindrical, sealed and closed  worst nonlinear error 0.00023 %
+[PASS] time step: nonlinear buffer within 0.005 % at 800 and 2000 steps against 12800; constant buffer within 0.02 % at 400 steps  nonlinear 0.0000% / 0.0007%, linear 400 steps 0.0036%
+[PASS] a planar input file without the condition at r1 stops with a message (nested and flat format)  ValueError
+[PASS] the --run output has the mass balance line (soil loss, cumulative uptake, error in %)  mass balance: soil loss 0.44998186, cumulative uptake 0.44998186 (umol_per_cm_root), error 0.0000 %
+[PASS] release 1.0: Freundlich c = alpha * cl^N without offset (a file with buf_C0 different from zero is refused); no potato preset; version 1.0  c(0.112) = 20.8161, presets 5, version 1.0
+[PASS] protocol case V2 (Norbert's run, n = 80): mass balance exact  error -2.66e-11 %
+[PASS] stiff early steps: no clamp, 2000 vs 8000 steps agree within 0.5%  diff=+0.001%  substep steps=0 max=1
+[PASS] built-in presets: mass created by clipping < 0.01% of uptake  worst clip_mass/cu = 0.00e+00
+[PASS] mass balance, Freundlich V4 (b 62.2, N 0.5)  dM/cu = 1.0000 / 1.0000 / 1.0000  (300n/1001, 300n/4001, 600n/4001)
+[PASS] mass balance, Freundlich V5 (b 40.7, N 0.3)  dM/cu = 1.0000 / 1.0000 / 1.0000  (300n/1001, 300n/4001, 600n/4001)
+   [info] stiff sink r0=0.0072: dM/exact=1.028  cu/dM=6.03  clip_mass=1.2 (cu-dM=1.2)
+   [info] stiff sink r0=0.72: dM/exact=1.003  cu/dM=6.17  clip_mass=22.5 (cu-dM=22.5)
+   MASS BALANCE diagnostic (informational): dM = soil mass lost [umol/cm root];
+   cu = reported MM uptake; cm = reported mass-flow term v0*C0 integral
+   closure ratios: dM/cu  and  dM/(cu+cm)   (1.000 = closed)
+   r0=0.0072  v0=0        dM=1.80660e-01 cu=1.80677e-01 cm=0.00000e+00  dM/cu=0.9999  dM/(cu+cm)=0.9999
+   r0=0.0072  v0=1.68e-06 dM=1.83005e-01 cu=1.82918e-01 cm=1.19051e-03  dM/cu=1.0005  dM/(cu+cm)=0.9940
+   r0=0.0072  v0=0.0001   dM=3.39814e-01 cu=3.33629e-01 cm=2.31773e-01  dM/cu=1.0185  dM/(cu+cm)=0.6010
+   r0=0.72    v0=0        dM=4.13215e+00 cu=4.13221e+00 cm=0.00000e+00  dM/cu=1.0000  dM/(cu+cm)=1.0000
+   r0=0.72    v0=1.68e-06 dM=4.40184e+00 cu=4.39333e+00 cm=2.87289e-02  dM/cu=1.0019  dM/(cu+cm)=0.9954
+   r0=0.72    v0=0.0001   dM=2.83340e+01 cu=2.78723e+01 cm=1.48819e+01  dM/cu=1.0166  dM/(cu+cm)=0.6627
+
+SUMMARY: 70/70 checks passed

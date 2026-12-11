@@ -1,0 +1,23 @@
+variant,form,soil,range,target_increment_per_vessel,solved,C_fitted,C_from_lower_start,C_from_upper_start,unique_within_1pct,increment_at_C,increment_at_lower_bound,increment_at_upper_bound,C_HCl_pair,C_fitted_over_C_HCl,reason_if_not_solved,note
+main,one_value,untreated,specified,13.4,False,,,,,,23.254978503326114,84.50980833967938,25.11,,target below the increment at the lower bound,
+main,one_value,untreated,supplementary theta*c_l..5*C_HCl,13.4,True,8.752489078231429,8.752489078231429,8.752489078231429,True,13.412729024476564,1.449578112117623,84.50980833967938,25.11,0.3485658732867953,,
+main,one_value,high,specified,65.2,False,,,,,,71.15973505038343,189.97729357182033,38.745,,target below the increment at the lower bound,lower bound = C-HCl of the untreated level (untreated not solved)
+main,one_value,high,supplementary theta*c_l..5*C_HCl,65.2,True,21.62009615663905,21.62009615663905,21.62009615663905,True,65.26295110201184,13.078907994101716,189.97729357182033,38.745,0.558009966618636,,
+main,measured_points,untreated,specified,13.4,False,,,,,,62.46196238609007,84.8028531924227,25.11,,target below the increment at the lower bound,
+main,measured_points,high,specified,65.2,False,,,,,,191.3710031926099,189.9130292034433,38.745,,target below the increment at the lower bound,"untreated not solved: untreated pair fixed at C-HCl (25.11), lower bound of high = 25.11"
+main,freundlich,untreated,specified,13.4,False,,,,,,14.917896001247707,20.335539199109938,25.11,,target below the increment at the lower bound,
+main,freundlich,high,specified,65.2,True,49.326832548857595,49.326832548857595,49.326832548857595,True,65.24631125464988,20.806116905944087,180.21291546632108,38.745,1.273114790266037,,"untreated not solved: untreated pair fixed at C-HCl (25.11), lower bound of high = 25.11"
+a1.6,one_value,untreated,specified,13.4,False,,,,,,24.06384812794902,75.69714845264815,25.11,,target below the increment at the lower bound,
+a1.6,one_value,untreated,supplementary theta*c_l..5*C_HCl,13.4,True,8.376997650544771,8.376997650544771,8.376997650544771,True,13.418211932484473,1.4602607103668224,75.69714845264815,25.11,0.33361201316386985,,
+a1.6,one_value,high,specified,65.2,False,,,,,,81.23167853944072,98.69210963377108,38.745,,target below the increment at the lower bound,lower bound = C-HCl of the untreated level (untreated not solved)
+a1.6,one_value,high,supplementary theta*c_l..5*C_HCl,65.2,True,16.985801544533647,16.985801544533647,16.985801544533647,True,65.75400543309351,13.3420583411384,98.69210963377108,38.745,0.43839983338582134,,
+a1,one_value,untreated,specified,13.4,False,,,,,,24.882824357933334,56.63460019956487,25.11,,target below the increment at the lower bound,
+a1,one_value,untreated,supplementary theta*c_l..5*C_HCl,13.4,True,8.107998042349708,8.107998042349708,8.107998042349708,True,13.4286231074861,1.469154878782943,56.63460019956487,25.11,0.32289916536637625,,
+a1,one_value,high,specified,65.2,False,,,,,,61.354695483091014,61.74395561450895,38.745,,target above the increment at the upper bound,lower bound = C-HCl of the untreated level (untreated not solved)
+a1,one_value,high,supplementary theta*c_l..5*C_HCl,65.2,False,,,,,,13.74540406572657,61.74395561450895,38.745,,target above the increment at the upper bound,
+nohairs,one_value,untreated,specified,13.4,False,,,,,,18.083343840534933,44.65119904422491,25.11,,target below the increment at the lower bound,
+nohairs,one_value,untreated,supplementary theta*c_l..5*C_HCl,13.4,True,11.393683949256765,11.393683949256765,11.393683949256765,True,13.401064249917873,1.5048215169219838,44.65119904422491,25.11,0.45375085421173894,,
+nohairs,one_value,high,specified,65.2,True,25.95098330636983,25.95098330636983,25.95098330636983,True,65.20405693833305,64.09036727420398,186.37090830036584,38.745,0.6697892194185013,,lower bound = C-HCl of the untreated level (untreated not solved)
+start2,one_value,untreated,specified,13.4,False,,,,,,17.84479466753594,64.34044313306372,25.11,,target below the increment at the lower bound,
+start2,one_value,untreated,supplementary theta*c_l..5*C_HCl,13.4,True,13.083377058543057,13.083377058543057,13.083377058543057,True,13.409401037510841,0.9383872602603639,64.34044313306372,25.11,0.5210424953621289,,
+start2,one_value,high,specified,65.2,True,32.42215858926051,32.42215858926051,32.42215858926051,True,65.32689244997488,56.7578101162593,187.89688336280975,38.745,0.8368088421540977,,lower bound = C-HCl of the untreated level (untreated not solved)

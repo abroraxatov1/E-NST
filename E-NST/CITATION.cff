@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use E-NST, please cite it as below (the DOI of the version you used is given on the Zenodo page of the release)."
+type: software
+title: "E-NST (Extended NST): open reconstruction of the NST 3.0 nutrient uptake model"
+abstract: "E-NST is a Python program for the transport of a solute to a root by diffusion and mass flow in a buffered soil, Michaelis-Menten uptake at the root surface and root hairs as a steady-state sink, in cylindrical and planar geometry. Version 1.0 is the code of paper 1 (soil potassium buffering representation, rhizosphere depletion and plant uptake)."
+version: "1.0.0"
+date-released: "2026-12-11"
+authors:
+  - family-names: "Akhatov"
+    given-names: "Abror"
+    orcid: "https://orcid.org/0009-0001-8891-0935"
+    affiliation: "SamDU AI Laboratory, Samarkand State University, Uzbekistan"
+  - family-names: "Kuchenbuch"
+    given-names: "Rolf"
+    orcid: "https://orcid.org/0009-0006-0733-7361"
+  - family-names: "Claassen"
+    given-names: "Norbert"
+keywords: ["rhizosphere", "nutrient uptake", "potassium", "root hairs", "buffer power", "mechanistic model", "NST 3.0"]
+license: MIT
+repository-code: "https://github.com/abroraxatov1/E-NST"

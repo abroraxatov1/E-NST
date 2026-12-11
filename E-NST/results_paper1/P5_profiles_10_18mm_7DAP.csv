@@ -1,0 +1,469 @@
+case,soil,pool,distance_mm,dC_umol_per_100g
+v0_zero,low,NH4OAc,10.1163,0.0069845
+v0_zero,low,NH4OAc,10.2709,0.00531709
+v0_zero,low,NH4OAc,10.4278,0.00401504
+v0_zero,low,NH4OAc,10.5871,0.00300661
+v0_zero,low,NH4OAc,10.7489,0.00223218
+v0_zero,low,NH4OAc,10.9131,0.00164262
+v0_zero,low,NH4OAc,11.0799,0.0011978
+v0_zero,low,NH4OAc,11.2492,0.000865285
+v0_zero,low,NH4OAc,11.4210,0.000619069
+v0_zero,low,NH4OAc,11.5956,0.000438535
+v0_zero,low,NH4OAc,11.7727,0.000307488
+v0_zero,low,NH4OAc,11.9526,0.000213345
+v0_zero,low,NH4OAc,12.1352,0.000146432
+v0_zero,low,NH4OAc,12.3207,9.93927e-05
+v0_zero,low,NH4OAc,12.5089,6.6696e-05
+v0_zero,low,NH4OAc,12.7000,4.42314e-05
+v0_zero,low,NH4OAc,12.8941,2.89803e-05
+v0_zero,low,NH4OAc,13.0911,1.87529e-05
+v0_zero,low,NH4OAc,13.2911,1.19806e-05
+v0_zero,low,NH4OAc,13.4942,7.55396e-06
+v0_zero,low,NH4OAc,13.7004,4.69897e-06
+v0_zero,low,NH4OAc,13.9097,2.88271e-06
+v0_zero,low,NH4OAc,14.1222,1.74343e-06
+v0_zero,low,NH4OAc,14.3380,1.03907e-06
+v0_zero,low,NH4OAc,14.5571,6.10037e-07
+v0_zero,low,NH4OAc,14.7795,3.52663e-07
+v0_zero,low,NH4OAc,15.0053,2.0067e-07
+v0_zero,low,NH4OAc,15.2346,1.12342e-07
+v0_zero,low,NH4OAc,15.4674,6.18522e-08
+v0_zero,low,NH4OAc,15.7037,3.34763e-08
+v0_zero,low,NH4OAc,15.9437,1.78033e-08
+v0_zero,low,NH4OAc,16.1873,9.29933e-09
+v0_zero,low,NH4OAc,16.4346,4.76889e-09
+v0_zero,low,NH4OAc,16.6857,2.40124e-09
+v0_zero,low,NH4OAc,16.9407,1.18947e-09
+v0_zero,low,NH4OAc,17.1995,5.85046e-10
+v0_zero,low,NH4OAc,17.4623,2.98329e-10
+v0_zero,low,NH4OAc,17.7291,1.84741e-10
+v0_zero,low,NH4OAc,18.0000,1.84741e-10
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,10.1163,0.00995845
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,10.2709,0.00960381
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,10.4278,0.00984333
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,10.5871,0.010687
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,10.7489,0.0121736
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,10.9131,0.0143739
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,11.0799,0.0173945
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,11.2492,0.0213827
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,11.4210,0.026534
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,11.5956,0.0330996
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,11.7727,0.0413975
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,11.9526,0.0518244
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,12.1352,0.0648709
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,12.3207,0.0811393
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,12.5089,0.101364
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,12.7000,0.126434
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,12.8941,0.157424
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,13.0911,0.195618
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,13.2911,0.242549
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,13.4942,0.300029
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,13.7004,0.370196
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,13.9097,0.455544
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,14.1222,0.558971
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,14.3380,0.683813
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,14.5571,0.833886
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,14.7795,1.01351
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,15.0053,1.22754
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,15.2346,1.48137
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,15.4674,1.78094
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,15.7037,2.13271
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,15.9437,2.54362
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,16.1873,3.02103
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,16.4346,3.57265
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,16.6857,4.20639
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,16.9407,4.93023
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,17.1995,5.75209
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,17.4623,6.67958
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,17.7291,7.71984
+v0_main_4.4e-7 (P1 Freundlich),low,NH4OAc,18.0000,7.71984
+v0_zero,low,HCl,10.1163,1.42922e-06
+v0_zero,low,HCl,10.2709,8.23917e-07
+v0_zero,low,HCl,10.4278,4.67436e-07
+v0_zero,low,HCl,10.5871,2.60873e-07
+v0_zero,low,HCl,10.7489,1.4316e-07
+v0_zero,low,HCl,10.9131,7.72168e-08
+v0_zero,low,HCl,11.0799,4.09167e-08
+v0_zero,low,HCl,11.2492,2.12908e-08
+v0_zero,low,HCl,11.4210,1.08729e-08
+v0_zero,low,HCl,11.5956,5.44828e-09
+v0_zero,low,HCl,11.7727,2.67743e-09
+v0_zero,low,HCl,11.9526,1.29003e-09
+v0_zero,low,HCl,12.1352,6.08698e-10
+v0_zero,low,HCl,12.3207,2.81322e-10
+v0_zero,low,HCl,12.5089,1.26056e-10
+v0_zero,low,HCl,12.7000,5.47381e-11
+v0_zero,low,HCl,12.8941,2.21058e-11
+v0_zero,low,HCl,13.0911,8.68441e-12
+v0_zero,low,HCl,13.2911,2.8948e-12
+v0_zero,low,HCl,13.4942,7.89492e-13
+v0_zero,low,HCl,13.7004,-2.63164e-13
+v0_zero,low,HCl,13.9097,0
+v0_zero,low,HCl,14.1222,0
+v0_zero,low,HCl,14.3380,0
+v0_zero,low,HCl,14.5571,-2.63164e-13
+v0_zero,low,HCl,14.7795,0
+v0_zero,low,HCl,15.0053,-5.26328e-13
+v0_zero,low,HCl,15.2346,-7.89492e-13
+v0_zero,low,HCl,15.4674,0
+v0_zero,low,HCl,15.7037,0
+v0_zero,low,HCl,15.9437,-5.26328e-13
+v0_zero,low,HCl,16.1873,0
+v0_zero,low,HCl,16.4346,0
+v0_zero,low,HCl,16.6857,-1.31582e-12
+v0_zero,low,HCl,16.9407,-1.31582e-12
+v0_zero,low,HCl,17.1995,0
+v0_zero,low,HCl,17.4623,5.26328e-13
+v0_zero,low,HCl,17.7291,-2.63164e-13
+v0_zero,low,HCl,18.0000,-2.63164e-13
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,10.1163,1.27989e-05
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,10.2709,1.88596e-05
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,10.4278,2.88578e-05
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,10.5871,4.47953e-05
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,10.7489,6.98579e-05
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,10.9131,0.000109025
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,11.0799,0.000170005
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,11.2492,0.000264663
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,11.4210,0.000411171
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,11.5956,0.00063722
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,11.7727,0.000984804
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,11.9526,0.00151725
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,12.1352,0.00232953
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,12.3207,0.00356309
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,12.5089,0.00542721
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,12.7000,0.00822918
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,12.8941,0.0124165
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,13.0911,0.0186352
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,13.2911,0.0278088
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,13.4942,0.0412446
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,13.7004,0.0607722
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,13.9097,0.0889221
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,14.1222,0.12915
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,14.3380,0.18611
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,14.5571,0.265979
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,14.7795,0.37683
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,15.0053,0.529029
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,15.2346,0.735657
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,15.4674,1.0129
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,15.7037,1.38036
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,15.9437,1.86127
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,16.1873,2.4825
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,16.4346,3.27432
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,16.6857,4.2698
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,16.9407,5.50398
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,17.1995,7.01259
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,17.4623,8.83048
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,17.7291,10.9898
+v0_main_4.4e-7 (P1 Freundlich),low,HCl,18.0000,10.9898
+v0_zero,untreated,NH4OAc,10.1163,2.94946
+v0_zero,untreated,NH4OAc,10.2709,2.64645
+v0_zero,untreated,NH4OAc,10.4278,2.36749
+v0_zero,untreated,NH4OAc,10.5871,2.11143
+v0_zero,untreated,NH4OAc,10.7489,1.8771
+v0_zero,untreated,NH4OAc,10.9131,1.66332
+v0_zero,untreated,NH4OAc,11.0799,1.46892
+v0_zero,untreated,NH4OAc,11.2492,1.29273
+v0_zero,untreated,NH4OAc,11.4210,1.13359
+v0_zero,untreated,NH4OAc,11.5956,0.990373
+v0_zero,untreated,NH4OAc,11.7727,0.861949
+v0_zero,untreated,NH4OAc,11.9526,0.74723
+v0_zero,untreated,NH4OAc,12.1352,0.645154
+v0_zero,untreated,NH4OAc,12.3207,0.554697
+v0_zero,untreated,NH4OAc,12.5089,0.474869
+v0_zero,untreated,NH4OAc,12.7000,0.404726
+v0_zero,untreated,NH4OAc,12.8941,0.343366
+v0_zero,untreated,NH4OAc,13.0911,0.289937
+v0_zero,untreated,NH4OAc,13.2911,0.243633
+v0_zero,untreated,NH4OAc,13.4942,0.203701
+v0_zero,untreated,NH4OAc,13.7004,0.169437
+v0_zero,untreated,NH4OAc,13.9097,0.14019
+v0_zero,untreated,NH4OAc,14.1222,0.11536
+v0_zero,untreated,NH4OAc,14.3380,0.0943975
+v0_zero,untreated,NH4OAc,14.5571,0.0768017
+v0_zero,untreated,NH4OAc,14.7795,0.0621208
+v0_zero,untreated,NH4OAc,15.0053,0.0499487
+v0_zero,untreated,NH4OAc,15.2346,0.0399234
+v0_zero,untreated,NH4OAc,15.4674,0.0317249
+v0_zero,untreated,NH4OAc,15.7037,0.0250721
+v0_zero,untreated,NH4OAc,15.9437,0.019721
+v0_zero,untreated,NH4OAc,16.1873,0.015462
+v0_zero,untreated,NH4OAc,16.4346,0.0121173
+v0_zero,untreated,NH4OAc,16.6857,0.00953917
+v0_zero,untreated,NH4OAc,16.9407,0.00760822
+v0_zero,untreated,NH4OAc,17.1995,0.00623191
+v0_zero,untreated,NH4OAc,17.4623,0.00534419
+v0_zero,untreated,NH4OAc,17.7291,0.00490581
+v0_zero,untreated,NH4OAc,18.0000,0.00490581
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,10.1163,3.25953
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,10.2709,3.07866
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,10.4278,2.92766
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,10.5871,2.80628
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,10.7489,2.71439
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,10.9131,2.65192
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,11.0799,2.61894
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,11.2492,2.61565
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,11.4210,2.64237
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,11.5956,2.69957
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,11.7727,2.78793
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,11.9526,2.90826
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,12.1352,3.0616
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,12.3207,3.2492
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,12.5089,3.47252
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,12.7000,3.73327
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,12.8941,4.03342
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,13.0911,4.37519
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,13.2911,4.76108
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,13.4942,5.19389
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,13.7004,5.67671
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,13.9097,6.21293
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,14.1222,6.80625
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,14.3380,7.46069
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,14.5571,8.18058
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,14.7795,8.97056
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,15.0053,9.83561
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,15.2346,10.781
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,15.4674,11.8122
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,15.7037,12.935
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,15.9437,14.1557
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,16.1873,15.4804
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,16.4346,16.9156
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,16.6857,18.4681
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,16.9407,20.1446
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,17.1995,21.9519
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,17.4623,23.897
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,17.7291,25.9868
+v0_main_4.4e-7 (P1 Freundlich),untreated,NH4OAc,18.0000,25.9868
+v0_zero,untreated,HCl,10.1163,0.922862
+v0_zero,untreated,HCl,10.2709,0.795065
+v0_zero,untreated,HCl,10.4278,0.682069
+v0_zero,untreated,HCl,10.5871,0.582581
+v0_zero,untreated,HCl,10.7489,0.495368
+v0_zero,untreated,HCl,10.9131,0.419259
+v0_zero,untreated,HCl,11.0799,0.353149
+v0_zero,untreated,HCl,11.2492,0.296
+v0_zero,untreated,HCl,11.4210,0.246841
+v0_zero,untreated,HCl,11.5956,0.20477
+v0_zero,untreated,HCl,11.7727,0.168955
+v0_zero,untreated,HCl,11.9526,0.138631
+v0_zero,untreated,HCl,12.1352,0.113099
+v0_zero,untreated,HCl,12.3207,0.0917266
+v0_zero,untreated,HCl,12.5089,0.0739417
+v0_zero,untreated,HCl,12.7000,0.0592329
+v0_zero,untreated,HCl,12.8941,0.0471448
+v0_zero,untreated,HCl,13.0911,0.0372751
+v0_zero,untreated,HCl,13.2911,0.0292706
+v0_zero,untreated,HCl,13.4942,0.0228236
+v0_zero,untreated,HCl,13.7004,0.0176679
+v0_zero,untreated,HCl,13.9097,0.0135751
+v0_zero,untreated,HCl,14.1222,0.0103504
+v0_zero,untreated,HCl,14.3380,0.00782958
+v0_zero,untreated,HCl,14.5571,0.00587462
+v0_zero,untreated,HCl,14.7795,0.00437104
+v0_zero,untreated,HCl,15.0053,0.00322442
+v0_zero,untreated,HCl,15.2346,0.00235769
+v0_zero,untreated,HCl,15.4674,0.00170847
+v0_zero,untreated,HCl,15.7037,0.0012268
+v0_zero,untreated,HCl,15.9437,0.000872998
+v0_zero,untreated,HCl,16.1873,0.000615952
+v0_zero,untreated,HCl,16.4346,0.000431526
+v0_zero,untreated,HCl,16.6857,0.000301274
+v0_zero,untreated,HCl,16.9407,0.000211364
+v0_zero,untreated,HCl,17.1995,0.000151724
+v0_zero,untreated,HCl,17.4623,0.000115397
+v0_zero,untreated,HCl,17.7291,9.81185e-05
+v0_zero,untreated,HCl,18.0000,9.81185e-05
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,10.1163,1.11291
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,10.2709,1.05022
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,10.4278,1.00707
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,10.5871,0.983205
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,10.7489,0.978536
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,10.9131,0.993185
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,11.0799,1.02748
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,11.2492,1.082
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,11.4210,1.15757
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,11.5956,1.25528
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,11.7727,1.37654
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,11.9526,1.52308
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,12.1352,1.69694
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,12.3207,1.90059
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,12.5089,2.13685
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,12.7000,2.40899
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,12.8941,2.72072
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,13.0911,3.07624
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,13.2911,3.48025
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,13.4942,3.93802
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,13.7004,4.45534
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,13.9097,5.03862
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,14.1222,5.6949
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,14.3380,6.43183
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,14.5571,7.25773
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,14.7795,8.18159
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,15.0053,9.21306
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,15.2346,10.3625
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,15.4674,11.6409
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,15.7037,13.0599
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,15.9437,14.6317
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,16.1873,16.3693
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,16.4346,18.286
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,16.6857,20.3955
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,16.9407,22.7121
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,17.1995,25.2502
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,17.4623,28.0245
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,17.7291,31.0494
+v0_main_4.4e-7 (P1 Freundlich),untreated,HCl,18.0000,31.0494
+v0_zero,high,NH4OAc,10.1163,92.312
+v0_zero,high,NH4OAc,10.2709,88.7398
+v0_zero,high,NH4OAc,10.4278,85.2393
+v0_zero,high,NH4OAc,10.5871,81.8119
+v0_zero,high,NH4OAc,10.7489,78.4589
+v0_zero,high,NH4OAc,10.9131,75.1815
+v0_zero,high,NH4OAc,11.0799,71.9811
+v0_zero,high,NH4OAc,11.2492,68.859
+v0_zero,high,NH4OAc,11.4210,65.8163
+v0_zero,high,NH4OAc,11.5956,62.8543
+v0_zero,high,NH4OAc,11.7727,59.9742
+v0_zero,high,NH4OAc,11.9526,57.1772
+v0_zero,high,NH4OAc,12.1352,54.4644
+v0_zero,high,NH4OAc,12.3207,51.8369
+v0_zero,high,NH4OAc,12.5089,49.296
+v0_zero,high,NH4OAc,12.7000,46.8427
+v0_zero,high,NH4OAc,12.8941,44.4781
+v0_zero,high,NH4OAc,13.0911,42.2033
+v0_zero,high,NH4OAc,13.2911,40.0195
+v0_zero,high,NH4OAc,13.4942,37.9277
+v0_zero,high,NH4OAc,13.7004,35.9291
+v0_zero,high,NH4OAc,13.9097,34.0248
+v0_zero,high,NH4OAc,14.1222,32.216
+v0_zero,high,NH4OAc,14.3380,30.5041
+v0_zero,high,NH4OAc,14.5571,28.8902
+v0_zero,high,NH4OAc,14.7795,27.3759
+v0_zero,high,NH4OAc,15.0053,25.9627
+v0_zero,high,NH4OAc,15.2346,24.6521
+v0_zero,high,NH4OAc,15.4674,23.446
+v0_zero,high,NH4OAc,15.7037,22.3465
+v0_zero,high,NH4OAc,15.9437,21.3557
+v0_zero,high,NH4OAc,16.1873,20.476
+v0_zero,high,NH4OAc,16.4346,19.7104
+v0_zero,high,NH4OAc,16.6857,19.0619
+v0_zero,high,NH4OAc,16.9407,18.534
+v0_zero,high,NH4OAc,17.1995,18.1307
+v0_zero,high,NH4OAc,17.4623,17.8565
+v0_zero,high,NH4OAc,17.7291,17.7165
+v0_zero,high,NH4OAc,18.0000,17.7165
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,10.1163,104.083
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,10.2709,101.915
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,10.4278,99.8621
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,10.5871,97.9269
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,10.7489,96.1126
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,10.9131,94.4221
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,11.0799,92.8586
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,11.2492,91.4255
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,11.4210,90.1259
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,11.5956,88.9633
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,11.7727,87.9413
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,11.9526,87.0633
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,12.1352,86.3331
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,12.3207,85.7545
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,12.5089,85.3313
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,12.7000,85.0675
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,12.8941,84.9674
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,13.0911,85.0352
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,13.2911,85.2752
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,13.4942,85.6922
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,13.7004,86.2909
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,13.9097,87.0762
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,14.1222,88.0534
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,14.3380,89.2277
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,14.5571,90.6048
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,14.7795,92.1907
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,15.0053,93.9914
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,15.2346,96.0136
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,15.4674,98.264
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,15.7037,100.75
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,15.9437,103.479
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,16.1873,106.459
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,16.4346,109.699
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,16.6857,113.209
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,16.9407,116.997
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,17.1995,121.074
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,17.4623,125.452
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,17.7291,130.143
+v0_main_4.4e-7 (P1 Freundlich),high,NH4OAc,18.0000,130.143
+v0_zero,high,HCl,10.1163,90.3665
+v0_zero,high,HCl,10.2709,87.1646
+v0_zero,high,HCl,10.4278,84.0251
+v0_zero,high,HCl,10.5871,80.9492
+v0_zero,high,HCl,10.7489,77.9377
+v0_zero,high,HCl,10.9131,74.9915
+v0_zero,high,HCl,11.0799,72.1116
+v0_zero,high,HCl,11.2492,69.2991
+v0_zero,high,HCl,11.4210,66.5547
+v0_zero,high,HCl,11.5956,63.8796
+v0_zero,high,HCl,11.7727,61.2748
+v0_zero,high,HCl,11.9526,58.7412
+v0_zero,high,HCl,12.1352,56.2799
+v0_zero,high,HCl,12.3207,53.8919
+v0_zero,high,HCl,12.5089,51.5784
+v0_zero,high,HCl,12.7000,49.3404
+v0_zero,high,HCl,12.8941,47.179
+v0_zero,high,HCl,13.0911,45.0955
+v0_zero,high,HCl,13.2911,43.091
+v0_zero,high,HCl,13.4942,41.1669
+v0_zero,high,HCl,13.7004,39.3244
+v0_zero,high,HCl,13.9097,37.5649
+v0_zero,high,HCl,14.1222,35.8899
+v0_zero,high,HCl,14.3380,34.3009
+v0_zero,high,HCl,14.5571,32.7996
+v0_zero,high,HCl,14.7795,31.3878
+v0_zero,high,HCl,15.0053,30.0672
+v0_zero,high,HCl,15.2346,28.8399
+v0_zero,high,HCl,15.4674,27.7082
+v0_zero,high,HCl,15.7037,26.6744
+v0_zero,high,HCl,15.9437,25.7411
+v0_zero,high,HCl,16.1873,24.9111
+v0_zero,high,HCl,16.4346,24.1876
+v0_zero,high,HCl,16.6857,23.5738
+v0_zero,high,HCl,16.9407,23.0737
+v0_zero,high,HCl,17.1995,22.6912
+v0_zero,high,HCl,17.4623,22.431
+v0_zero,high,HCl,17.7291,22.2981
+v0_zero,high,HCl,18.0000,22.2981
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,10.1163,104.103
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,10.2709,102.18
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,10.4278,100.357
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,10.5871,98.6351
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,10.7489,97.0175
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,10.9131,95.5064
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,11.0799,94.1044
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,11.2492,92.8143
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,11.4210,91.6388
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,11.5956,90.5807
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,11.7727,89.6432
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,11.9526,88.8292
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,12.1352,88.1421
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,12.3207,87.5851
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,12.5089,87.1618
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,12.7000,86.8757
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,12.8941,86.7309
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,13.0911,86.7311
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,13.2911,86.8806
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,13.4942,87.1838
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,13.7004,87.6452
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,13.9097,88.2697
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,14.1222,89.0623
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,14.3380,90.0285
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,14.5571,91.1738
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,14.7795,92.5043
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,15.0053,94.0262
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,15.2346,95.7465
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,15.4674,97.6721
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,15.7037,99.8109
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,15.9437,102.171
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,16.1873,104.761
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,16.4346,107.59
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,16.6857,110.669
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,16.9407,114.008
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,17.1995,117.619
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,17.4623,121.515
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,17.7291,125.709
+v0_main_4.4e-7 (P1 Freundlich),high,HCl,18.0000,125.709

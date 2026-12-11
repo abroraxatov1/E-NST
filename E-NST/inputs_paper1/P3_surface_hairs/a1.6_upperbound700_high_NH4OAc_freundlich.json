@@ -1,0 +1,95 @@
+{
+ "enst_input_version": "1.0",
+ "run_name": "a1.6_upperbound700_high_NH4OAc_freundlich",
+ "ion": "K",
+ "treatment": "high (K3)",
+ "uptake": {
+  "max_influx": 1.73e-05,
+  "michaelis_constant": 0.0263,
+  "minimum_concentration": 0.0011
+ },
+ "soil_transport": {
+  "diffusion_coefficient_in_water": 1.98e-05,
+  "water_content": 0.25,
+  "impedance_factor": {
+   "mode": "auto"
+  },
+  "water_flux_at_root_surface": 4.4e-07,
+  "bulk_density": 1.35,
+  "initial_solution_concentration": 5.44,
+  "buffer": {
+   "model": "freundlich",
+   "through_origin": false,
+   "pairs": [
+    {
+     "cl": 0.112,
+     "c": 3.9825
+    },
+    {
+     "cl": 0.62,
+     "c": 6.9795
+    },
+    {
+     "cl": 5.44,
+     "c": 18.4275
+    }
+   ]
+  }
+ },
+ "root_morphology": {
+  "root_cylinder": {
+   "radius": 0.0073,
+   "half_distance_to_neighbour": {
+    "value": 1.8073
+   },
+   "length": 1,
+   "growth": {
+    "type": "none"
+   }
+  },
+  "root_hairs": {
+   "include": true,
+   "radius": 0.0005,
+   "density": {
+    "segments": [
+     {
+      "to_cm": 0.025,
+      "hairs_per_cm": 2006.7
+     },
+     {
+      "to_cm": 0.05,
+      "hairs_per_cm": 1159.1
+     },
+     {
+      "to_cm": 0.075,
+      "hairs_per_cm": 598.3
+     },
+     {
+      "to_cm": 0.1,
+      "hairs_per_cm": 249.3
+     },
+     {
+      "to_cm": 0.125,
+      "hairs_per_cm": 49.9
+     }
+    ]
+   }
+  }
+ },
+ "run": {
+  "start_DAP": 3.0,
+  "end_DAP": 7.0,
+  "output_DAP": [
+   4.0,
+   7.0
+  ],
+  "numerics": {
+   "radial_nodes": 800,
+   "time_steps": 2000
+  },
+  "boundary_r1": "closed",
+  "geometry": "planar",
+  "slab_thickness_cm": 1.8,
+  "surface_ratio_Ar_Ap": 1.6
+ }
+}

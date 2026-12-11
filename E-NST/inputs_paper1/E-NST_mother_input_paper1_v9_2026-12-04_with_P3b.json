@@ -1,0 +1,506 @@
+{
+ "_meta": {
+  "title": "E-NST mother input file, paper 1 (buffer power representation, Kuchenbuch & Jungk experiment)",
+  "version": "v9, 2026-12-04 (run packages P1-P6 for E-NST 1.0); P3b added 2026-12-04",
+  "prepared_by": "Claude for Rolf Kuchenbuch; sent to Abror Akhatov",
+  "replaces": "v8 of 2026-11-23 and the provisional runs in results/ of the E-NST 1.0 package",
+  "changes_from_v8": [
+   "Code frozen (E-NST 1.0, 29 Nov 2026); open points of v8 settled: steady-state hair sink is the program default; segmented form passes through the origin; planar key names as in the 1.0 input format; Imax division by 1 + A_h/A_r done by the program.",
+   "Numerics 800 nodes, 2000 time steps (1.0 default).",
+   "Form names in the files: one_value = single pair, measured_points = segmented, freundlich = Freundlich.",
+   "Measured uptake per vessel and the uptake increment 4-7 DAP as the uptake criterion (decision of 26 Nov).",
+   "New: freundlich_2pt (low + untreated pairs), v0 = 0, release split 0-10.75 / 10.75-18 mm, day-4 NH4OAc profile comparison, root radius 0.014 cm.",
+   "Root-hair upper bound: 700 hairs per mm2 of plane in the first compartment, whole midpoint profile scaled by the same factor (70000 / (7722 a); 2.92 at a = 3.1).",
+   "Packages P1-P5 delivered as complete input files (format 1.0); P6 inputs follow.",
+   "Main root-hair input changed from compartment counts (endpoint, A_h/A_r 1.6, Imax_eff 6.64e-6) to midpoint classes (A_h/A_r 1.23, Imax_eff 7.76e-6), Rolf 3 Dec 2026; endpoint kept as P3 sensitivity.",
+   "P3b added 4 Dec 2026 (Rolf): root hairs of rape from Hofbauer (1990, Tab. 6; soil, K(-1) and K(3)) as sensitivity case; Imax division kept (Hofbauer's soil-derived Imax for rape = 0.90 x Meyer's solution Imax per cylinder); no runs with undivided Imax."
+  ],
+  "rules": [
+   "Treatment names low, untreated, high.",
+   "Inputs measured or taken unchanged from a stated source; conversions by the program.",
+   "No input changed by hand; deviations reported, not corrected."
+  ]
+ },
+ "common_inputs": {
+  "Dl": 1.98e-05,
+  "theta": 0.25,
+  "f_mode": "auto (Barraclough and Tinker 1981)",
+  "v0": 4.4e-07,
+  "Imax": 1.73e-05,
+  "Imax_basis": "root cylinder; divided by 1 + A_h/A_r by the program in hair runs",
+  "Km": 0.0263,
+  "Cmin": 0.0011,
+  "bulk_density": 1.35,
+  "root_radius": 0.0073,
+  "hair_compartment_width_cm": 0.025,
+  "hair_radius": 0.0005,
+  "hair_mode": "steady state (program default)",
+  "geometry": "planar",
+  "slab_thickness_cm": 1.8,
+  "surface_ratio_Ar_Ap": 3.1,
+  "boundary_r1": "closed",
+  "start_DAP": 3,
+  "end_DAP": 7,
+  "output_DAP": [
+   4,
+   7
+  ],
+  "radial_nodes": 800,
+  "time_steps": 2000,
+  "hairs_per_cm_root_midpoint_classes": [
+   354.2,
+   204.6,
+   105.6,
+   44.0,
+   8.8
+  ],
+  "hair_input_rule": "midpoint classes: hairs ending in a compartment counted half (Rolf, 3 Dec 2026; endpoint counts would overstate the hair surface); A_h/A_r 1.23, Imax_eff 7.76e-6",
+  "hair_endpoint_counts_sensitivity": [
+   440,
+   268.4,
+   140.8,
+   70.4,
+   17.6
+  ]
+ },
+ "treatments": {
+  "low": {
+   "Cli": 0.112,
+   "K_NH4OAc_umol_100g": 295,
+   "K_HCl_umol_100g": 1560
+  },
+  "untreated": {
+   "Cli": 0.62,
+   "K_NH4OAc_umol_100g": 517,
+   "K_HCl_umol_100g": 1860
+  },
+  "high": {
+   "Cli": 5.44,
+   "K_NH4OAc_umol_100g": 1365,
+   "K_HCl_umol_100g": 2870
+  }
+ },
+ "buffer_pairs_cl_C_umol_cm3": {
+  "NH4OAc": [
+   [
+    0.112,
+    3.9825
+   ],
+   [
+    0.62,
+    6.9795
+   ],
+   [
+    5.44,
+    18.4275
+   ]
+  ],
+  "HCl": [
+   [
+    0.112,
+    21.06
+   ],
+   [
+    0.62,
+    25.11
+   ],
+   [
+    5.44,
+    38.745
+   ]
+  ]
+ },
+ "measured_uptake_umol_per_vessel": {
+  "low": {
+   "DAP4": 40.5,
+   "DAP7": 39.2,
+   "increment": -1.3
+  },
+  "untreated": {
+   "DAP4": 53.3,
+   "DAP7": 66.7,
+   "increment": 13.4
+  },
+  "high": {
+   "DAP4": 141.5,
+   "DAP7": 206.7,
+   "increment": 65.2
+  },
+  "plane_area_cm2": 13.85,
+  "note": "seed-K corrected"
+ },
+ "measured_profiles": {
+  "day7": "data/ of the E-NST 1.0 package (NH4OAc, HCl)",
+  "day4_NH4OAc": "low/untreated/high_NH4OAc_d4.csv sent 2026-12-03 (low re-digitized near the root; -28 point removed)"
+ },
+ "evaluation": {
+  "uptake": "increment 4-7 DAP per vessel vs measured",
+  "profiles": "dC ratio, depleted amount ratio, mean depletion distance difference, ME, nRMSE; cutoffs 0.31 and 0.9 mm; range to 10 mm; day 7 both pools, day 4 NH4OAc",
+  "release_split_mm": [
+   [
+    0,
+    10.75
+   ],
+   [
+    10.75,
+    18
+   ]
+  ]
+ },
+ "packages": {
+  "P1_main": {
+   "runs": [
+    "main_high_HCl_freundlich_a3.1_start3",
+    "main_high_HCl_measured_points_a3.1_start3",
+    "main_high_HCl_one_value_a3.1_start3",
+    "main_high_NH4OAc_freundlich_a3.1_start3",
+    "main_high_NH4OAc_measured_points_a3.1_start3",
+    "main_high_NH4OAc_one_value_a3.1_start3",
+    "main_low_HCl_freundlich_a3.1_start3",
+    "main_low_HCl_measured_points_a3.1_start3",
+    "main_low_HCl_one_value_a3.1_start3",
+    "main_low_NH4OAc_freundlich_a3.1_start3",
+    "main_low_NH4OAc_measured_points_a3.1_start3",
+    "main_low_NH4OAc_one_value_a3.1_start3",
+    "main_untreated_HCl_freundlich_a3.1_start3",
+    "main_untreated_HCl_measured_points_a3.1_start3",
+    "main_untreated_HCl_one_value_a3.1_start3",
+    "main_untreated_NH4OAc_freundlich_a3.1_start3",
+    "main_untreated_NH4OAc_measured_points_a3.1_start3",
+    "main_untreated_NH4OAc_one_value_a3.1_start3"
+   ],
+   "note": "3 soils x 2 pools x 3 forms; first package"
+  },
+  "P2_start_hairs": {
+   "runs": [
+    "nohairs_high_HCl_freundlich_a3.1_start3",
+    "nohairs_high_HCl_measured_points_a3.1_start3",
+    "nohairs_high_HCl_one_value_a3.1_start3",
+    "nohairs_high_NH4OAc_freundlich_a3.1_start3",
+    "nohairs_high_NH4OAc_measured_points_a3.1_start3",
+    "nohairs_high_NH4OAc_one_value_a3.1_start3",
+    "nohairs_low_HCl_freundlich_a3.1_start3",
+    "nohairs_low_HCl_measured_points_a3.1_start3",
+    "nohairs_low_HCl_one_value_a3.1_start3",
+    "nohairs_low_NH4OAc_freundlich_a3.1_start3",
+    "nohairs_low_NH4OAc_measured_points_a3.1_start3",
+    "nohairs_low_NH4OAc_one_value_a3.1_start3",
+    "nohairs_untreated_HCl_freundlich_a3.1_start3",
+    "nohairs_untreated_HCl_measured_points_a3.1_start3",
+    "nohairs_untreated_HCl_one_value_a3.1_start3",
+    "nohairs_untreated_NH4OAc_freundlich_a3.1_start3",
+    "nohairs_untreated_NH4OAc_measured_points_a3.1_start3",
+    "nohairs_untreated_NH4OAc_one_value_a3.1_start3",
+    "start2.5_high_HCl_freundlich_a3.1",
+    "start2.5_high_HCl_measured_points_a3.1",
+    "start2.5_high_HCl_one_value_a3.1",
+    "start2.5_high_NH4OAc_freundlich_a3.1",
+    "start2.5_high_NH4OAc_measured_points_a3.1",
+    "start2.5_high_NH4OAc_one_value_a3.1",
+    "start2.5_low_HCl_freundlich_a3.1",
+    "start2.5_low_HCl_measured_points_a3.1",
+    "start2.5_low_HCl_one_value_a3.1",
+    "start2.5_low_NH4OAc_freundlich_a3.1",
+    "start2.5_low_NH4OAc_measured_points_a3.1",
+    "start2.5_low_NH4OAc_one_value_a3.1",
+    "start2.5_untreated_HCl_freundlich_a3.1",
+    "start2.5_untreated_HCl_measured_points_a3.1",
+    "start2.5_untreated_HCl_one_value_a3.1",
+    "start2.5_untreated_NH4OAc_freundlich_a3.1",
+    "start2.5_untreated_NH4OAc_measured_points_a3.1",
+    "start2.5_untreated_NH4OAc_one_value_a3.1",
+    "start2_high_HCl_freundlich_a3.1",
+    "start2_high_HCl_measured_points_a3.1",
+    "start2_high_HCl_one_value_a3.1",
+    "start2_high_NH4OAc_freundlich_a3.1",
+    "start2_high_NH4OAc_measured_points_a3.1",
+    "start2_high_NH4OAc_one_value_a3.1",
+    "start2_low_HCl_freundlich_a3.1",
+    "start2_low_HCl_measured_points_a3.1",
+    "start2_low_HCl_one_value_a3.1",
+    "start2_low_NH4OAc_freundlich_a3.1",
+    "start2_low_NH4OAc_measured_points_a3.1",
+    "start2_low_NH4OAc_one_value_a3.1",
+    "start2_untreated_HCl_freundlich_a3.1",
+    "start2_untreated_HCl_measured_points_a3.1",
+    "start2_untreated_HCl_one_value_a3.1",
+    "start2_untreated_NH4OAc_freundlich_a3.1",
+    "start2_untreated_NH4OAc_measured_points_a3.1",
+    "start2_untreated_NH4OAc_one_value_a3.1"
+   ],
+   "note": "start 2 and 2.5 DAP; no hairs"
+  },
+  "P3_surface_hairs": {
+   "runs": [
+    "a1.6_endpoint_high_HCl_freundlich",
+    "a1.6_endpoint_high_NH4OAc_freundlich",
+    "a1.6_endpoint_low_HCl_freundlich",
+    "a1.6_endpoint_low_NH4OAc_freundlich",
+    "a1.6_endpoint_untreated_HCl_freundlich",
+    "a1.6_endpoint_untreated_NH4OAc_freundlich",
+    "a1.6_midpoint_high_HCl_freundlich",
+    "a1.6_midpoint_high_NH4OAc_freundlich",
+    "a1.6_midpoint_low_HCl_freundlich",
+    "a1.6_midpoint_low_NH4OAc_freundlich",
+    "a1.6_midpoint_untreated_HCl_freundlich",
+    "a1.6_midpoint_untreated_NH4OAc_freundlich",
+    "a1.6_nohairs_high_HCl_freundlich",
+    "a1.6_nohairs_high_NH4OAc_freundlich",
+    "a1.6_nohairs_low_HCl_freundlich",
+    "a1.6_nohairs_low_NH4OAc_freundlich",
+    "a1.6_nohairs_untreated_HCl_freundlich",
+    "a1.6_nohairs_untreated_NH4OAc_freundlich",
+    "a1.6_upperbound700_high_HCl_freundlich",
+    "a1.6_upperbound700_high_NH4OAc_freundlich",
+    "a1.6_upperbound700_low_HCl_freundlich",
+    "a1.6_upperbound700_low_NH4OAc_freundlich",
+    "a1.6_upperbound700_untreated_HCl_freundlich",
+    "a1.6_upperbound700_untreated_NH4OAc_freundlich",
+    "a1_endpoint_high_HCl_freundlich",
+    "a1_endpoint_high_NH4OAc_freundlich",
+    "a1_endpoint_low_HCl_freundlich",
+    "a1_endpoint_low_NH4OAc_freundlich",
+    "a1_endpoint_untreated_HCl_freundlich",
+    "a1_endpoint_untreated_NH4OAc_freundlich",
+    "a1_midpoint_high_HCl_freundlich",
+    "a1_midpoint_high_NH4OAc_freundlich",
+    "a1_midpoint_low_HCl_freundlich",
+    "a1_midpoint_low_NH4OAc_freundlich",
+    "a1_midpoint_untreated_HCl_freundlich",
+    "a1_midpoint_untreated_NH4OAc_freundlich",
+    "a1_nohairs_high_HCl_freundlich",
+    "a1_nohairs_high_NH4OAc_freundlich",
+    "a1_nohairs_low_HCl_freundlich",
+    "a1_nohairs_low_NH4OAc_freundlich",
+    "a1_nohairs_untreated_HCl_freundlich",
+    "a1_nohairs_untreated_NH4OAc_freundlich",
+    "a1_upperbound700_high_HCl_freundlich",
+    "a1_upperbound700_high_NH4OAc_freundlich",
+    "a1_upperbound700_low_HCl_freundlich",
+    "a1_upperbound700_low_NH4OAc_freundlich",
+    "a1_upperbound700_untreated_HCl_freundlich",
+    "a1_upperbound700_untreated_NH4OAc_freundlich",
+    "a3.1_endpoint_high_HCl_freundlich",
+    "a3.1_endpoint_high_NH4OAc_freundlich",
+    "a3.1_endpoint_low_HCl_freundlich",
+    "a3.1_endpoint_low_NH4OAc_freundlich",
+    "a3.1_endpoint_untreated_HCl_freundlich",
+    "a3.1_endpoint_untreated_NH4OAc_freundlich",
+    "a3.1_nohairs_high_HCl_freundlich",
+    "a3.1_nohairs_high_NH4OAc_freundlich",
+    "a3.1_nohairs_low_HCl_freundlich",
+    "a3.1_nohairs_low_NH4OAc_freundlich",
+    "a3.1_nohairs_untreated_HCl_freundlich",
+    "a3.1_nohairs_untreated_NH4OAc_freundlich",
+    "a3.1_upperbound700_high_HCl_freundlich",
+    "a3.1_upperbound700_high_NH4OAc_freundlich",
+    "a3.1_upperbound700_low_HCl_freundlich",
+    "a3.1_upperbound700_low_NH4OAc_freundlich",
+    "a3.1_upperbound700_untreated_HCl_freundlich",
+    "a3.1_upperbound700_untreated_NH4OAc_freundlich",
+    "r0.014_high_HCl_freundlich_a3.1",
+    "r0.014_high_NH4OAc_freundlich_a3.1",
+    "r0.014_low_HCl_freundlich_a3.1",
+    "r0.014_low_NH4OAc_freundlich_a3.1",
+    "r0.014_untreated_HCl_freundlich_a3.1",
+    "r0.014_untreated_NH4OAc_freundlich_a3.1"
+   ],
+   "note": "a 3.1/1.6/1 x hair input midpoint (main)/endpoint/none/upperbound700; r0 0.014; Freundlich only"
+  },
+  "P4_RevMod": {
+   "runs": "fits, no input files",
+   "low": "C fixed at the HCl pair (0.112, 21.06)",
+   "fitted": [
+    "untreated",
+    "high"
+   ],
+   "target_umol_per_vessel": {
+    "untreated": 13.4,
+    "high": 65.2
+   },
+   "single_pair": "bisection per level",
+   "segmented_freundlich": "joint fit of untreated and high, low fixed, C rising with cl",
+   "bounds": "C at next lower level to 5 x C-HCl of the same level",
+   "tolerance_rel": 0.01,
+   "uniqueness": "search from both bounds",
+   "refits_single_pair": [
+    "a 1.6",
+    "a 1",
+    "no hairs",
+    "start 2 DAP"
+   ],
+   "note": "composite profile not compared with a measured profile"
+  },
+  "P5_soil_sensitivity": {
+   "runs": [
+    "freundlich2pt_high_HCl_a3.1_start3",
+    "freundlich2pt_high_NH4OAc_a3.1_start3",
+    "freundlich2pt_low_HCl_a3.1_start3",
+    "freundlich2pt_low_NH4OAc_a3.1_start3",
+    "freundlich2pt_untreated_HCl_a3.1_start3",
+    "freundlich2pt_untreated_NH4OAc_a3.1_start3",
+    "reservoir_high_HCl_freundlich",
+    "reservoir_high_NH4OAc_freundlich",
+    "reservoir_low_HCl_freundlich",
+    "reservoir_low_NH4OAc_freundlich",
+    "reservoir_untreated_HCl_freundlich",
+    "reservoir_untreated_NH4OAc_freundlich",
+    "theta_x0.7_high_HCl_freundlich",
+    "theta_x0.7_high_NH4OAc_freundlich",
+    "theta_x0.7_low_HCl_freundlich",
+    "theta_x0.7_low_NH4OAc_freundlich",
+    "theta_x0.7_untreated_HCl_freundlich",
+    "theta_x0.7_untreated_NH4OAc_freundlich",
+    "theta_x1.3_high_HCl_freundlich",
+    "theta_x1.3_high_NH4OAc_freundlich",
+    "theta_x1.3_low_HCl_freundlich",
+    "theta_x1.3_low_NH4OAc_freundlich",
+    "theta_x1.3_untreated_HCl_freundlich",
+    "theta_x1.3_untreated_NH4OAc_freundlich",
+    "v0_2.7e-7_high_HCl_freundlich",
+    "v0_2.7e-7_high_NH4OAc_freundlich",
+    "v0_2.7e-7_low_HCl_freundlich",
+    "v0_2.7e-7_low_NH4OAc_freundlich",
+    "v0_2.7e-7_untreated_HCl_freundlich",
+    "v0_2.7e-7_untreated_NH4OAc_freundlich",
+    "v0_x0.7_high_HCl_freundlich",
+    "v0_x0.7_high_NH4OAc_freundlich",
+    "v0_x0.7_low_HCl_freundlich",
+    "v0_x0.7_low_NH4OAc_freundlich",
+    "v0_x0.7_untreated_HCl_freundlich",
+    "v0_x0.7_untreated_NH4OAc_freundlich",
+    "v0_x1.3_high_HCl_freundlich",
+    "v0_x1.3_high_NH4OAc_freundlich",
+    "v0_x1.3_low_HCl_freundlich",
+    "v0_x1.3_low_NH4OAc_freundlich",
+    "v0_x1.3_untreated_HCl_freundlich",
+    "v0_x1.3_untreated_NH4OAc_freundlich",
+    "v0_zero_high_HCl_freundlich",
+    "v0_zero_high_NH4OAc_freundlich",
+    "v0_zero_low_HCl_freundlich",
+    "v0_zero_low_NH4OAc_freundlich",
+    "v0_zero_untreated_HCl_freundlich",
+    "v0_zero_untreated_NH4OAc_freundlich"
+   ],
+   "note": "freundlich_2pt; v0 2.7e-7, x0.7, x1.3, 0; theta x0.7, x1.3; reservoir at 18 mm; Freundlich only"
+  },
+  "P6_closure_kinetics": {
+   "runs": [
+    "closure_floor140_high_NH4OAc_freundlich_a3.1_start3",
+    "closure_floor140_high_NH4OAc_measured_points_a3.1_start3",
+    "closure_floor140_high_NH4OAc_one_value_a3.1_start3",
+    "closure_floor140_low_NH4OAc_freundlich_a3.1_start3",
+    "closure_floor140_low_NH4OAc_measured_points_a3.1_start3",
+    "closure_floor140_low_NH4OAc_one_value_a3.1_start3",
+    "closure_floor140_untreated_NH4OAc_freundlich_a3.1_start3",
+    "closure_floor140_untreated_NH4OAc_measured_points_a3.1_start3",
+    "closure_floor140_untreated_NH4OAc_one_value_a3.1_start3",
+    "meyerK125_high_HCl_freundlich_a3.1_start3",
+    "meyerK125_high_NH4OAc_freundlich_a3.1_start3",
+    "meyerK125_low_HCl_freundlich_a3.1_start3",
+    "meyerK125_low_NH4OAc_freundlich_a3.1_start3",
+    "meyerK125_untreated_HCl_freundlich_a3.1_start3",
+    "meyerK125_untreated_NH4OAc_freundlich_a3.1_start3",
+    "meyerK25_high_HCl_freundlich_a3.1_start3",
+    "meyerK25_high_NH4OAc_freundlich_a3.1_start3",
+    "meyerK25_low_HCl_freundlich_a3.1_start3",
+    "meyerK25_low_NH4OAc_freundlich_a3.1_start3",
+    "meyerK25_untreated_HCl_freundlich_a3.1_start3",
+    "meyerK25_untreated_NH4OAc_freundlich_a3.1_start3",
+    "meyerK5_high_HCl_freundlich_a3.1_start3",
+    "meyerK5_high_NH4OAc_freundlich_a3.1_start3",
+    "meyerK5_low_HCl_freundlich_a3.1_start3",
+    "meyerK5_low_NH4OAc_freundlich_a3.1_start3",
+    "meyerK5_untreated_HCl_freundlich_a3.1_start3",
+    "meyerK5_untreated_NH4OAc_freundlich_a3.1_start3"
+   ],
+   "closure_test": {
+    "common_floor_umol_100g": 140,
+    "floor_umol_cm3": 1.89,
+    "basis": "mean of lowest NH4OAc beyond 0.31 mm, low 135 and untreated 144 (Rolf 3 Dec 2026: one common floor)",
+    "pairs_NH4OAc_shifted": [
+     [
+      0.112,
+      2.0925
+     ],
+     [
+      0.62,
+      5.0895
+     ],
+     [
+      5.44,
+      16.5375
+     ]
+    ]
+   },
+   "meyer_1993_tab3_6_rape": {
+    "source": "Meyer (1993) Tab. 3.6; Imax per cm2 root cylinder; Km, Cmin in umol cm-3",
+    "K1": [
+     1.73e-05,
+     0.0263,
+     0.0011
+    ],
+    "K5": [
+     8.9e-06,
+     0.0191,
+     0.0012
+    ],
+    "K25": [
+     6.5e-06,
+     0.012,
+     0.0046
+    ],
+    "K125": [
+     4.3e-06,
+     0.0142,
+     0.005
+    ]
+   },
+   "not_run": [
+    "screen resistance (no screen layer in frozen code; analytical estimate)",
+    "v0 reduced after cotyledons (covered by P5)",
+    "ion-exchange paper experiment (postponed)"
+   ]
+  },
+  "P3b_hofbauer": {
+   "runs": [
+    "a3.1_hofbauer_high_HCl_freundlich",
+    "a3.1_hofbauer_high_NH4OAc_freundlich",
+    "a3.1_hofbauer_low_HCl_freundlich",
+    "a3.1_hofbauer_low_NH4OAc_freundlich",
+    "a3.1_hofbauer_untreated_HCl_freundlich",
+    "a3.1_hofbauer_untreated_NH4OAc_freundlich"
+   ],
+   "hair_segments_to_cm_hairs_per_cm": [
+    [
+     0.02,
+     206.5
+    ],
+    [
+     0.04,
+     56.75
+    ],
+    [
+     0.06,
+     15.5
+    ],
+    [
+     0.08,
+     4.75
+    ],
+    [
+     0.1,
+     1.5
+    ],
+    [
+     0.12,
+     0.25
+    ]
+   ],
+   "source": "Hofbauer T (1990) Diplomarbeit Goettingen, Tab. 6, rape: hairs ending in each 0.2 mm class; midpoint rule as main input; mean of K(-1) and K(3) (K had no effect on rape hairs)",
+   "derived": "hair length 5.7 cm per cm root, A_h/A_r 0.39 (Hofbauer's intersection count: 7.3-7.8 cm per cm root)",
+   "note": "Freundlich, both pools, 3 soils, a 3.1, start 3 DAP; otherwise as P1; results 1, 2 and 4 of P1 and the difference to the P1 run"
+  }
+ },
+ "planned_paper2_cylindrical": "unchanged from v8 (graded root-hair series, 78 runs)"
+}
