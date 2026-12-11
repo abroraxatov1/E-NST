@@ -1,11 +1,19 @@
 # E-NST (Extended NST) – version 1.0
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25083451.svg)](https://doi.org/10.5281/zenodo.25083451)
+
+DOI of version 1.0.0: https://doi.org/10.5281/zenodo.25083451 (all versions: https://doi.org/10.5281/zenodo.25083450).
+
 Open reconstruction of the NST 3.0 nutrient-uptake model (Claassen school): transport of a solute to a root by diffusion and mass flow in a buffered soil,
 Michaelis-Menten uptake at the root surface and root hairs as a steady-state sink; cylindrical and planar geometry. E-NST 1.0 is the code behind paper 1,
 *Effects of Soil Potassium Buffering Representation on Rhizosphere Potassium Depletion and Plant Uptake* (R. Kuchenbuch, A. Akhatov, N. Claassen).
 
 This is the **code and data archive** of E-NST 1.0 (GitHub, with a Zenodo DOI for each release). The program is frozen: the file `src/E-NST_1.0.py` is unchanged since 29 Nov 2026
-(sha256 `a66a0d33eae7add36bb2d2e5a24d7acbe6f4d9e7a084cc583a46f629f18f281f`; `python scripts/check_freeze.py` checks it). Licence: MIT for the code, CC BY 4.0 for the digitised profiles in `data/` (see `data/LICENSE.md`). How to cite: see `CITATION.cff` and the Zenodo page of the release.
+(sha256 `a66a0d33eae7add36bb2d2e5a24d7acbe6f4d9e7a084cc583a46f629f18f281f`; `python scripts/check_freeze.py` checks it). Licence: MIT for the code, CC BY 4.0 for the digitised profiles in `data/` (see `data/LICENSE.md`). How to cite: see the section 'How to cite' below.
+
+## How to cite
+Akhatov, A., Kuchenbuch, R., & Claassen, N. (2026). *E-NST 1.0* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25083451
+(DOI of all versions: https://doi.org/10.5281/zenodo.25083450; machine-readable form: `CITATION.cff`.)
 
 ## Contents
 | folder / file | content |
